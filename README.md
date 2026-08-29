@@ -1,182 +1,74 @@
 <div align="center">
 
-# 🧠⚡ DSA × PYTHON
+# 🚀 Bridging the Gap
 
-## Bridging the Gap
+## How Python Simplifies Data Structures and Algorithms for Beginners
 
-### How Python Simplifies Data Structures and Algorithms for Beginners
-
-<br>
+### 🎓 Infosys Springboard — Self-Learning Article
 
 <p>
-  <strong>🎓 INFOSYS SPRINGBOARD • SELF-LEARNING ARTICLE</strong>
+  <em>Connecting DSA Theory with Practical Python Programming</em>
 </p>
 
 <br>
 
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![DSA](https://img.shields.io/badge/DSA-Fundamentals-6C63FF?style=for-the-badge)](#-skills--concepts)
-[![Learning](https://img.shields.io/badge/Learning-Self--Study-00A67E?style=for-the-badge)](#-learning-journey)
-[![Article](https://img.shields.io/badge/Article-700--1000%20Words-FF6B6B?style=for-the-badge)](#-article)
-
-<br>
-
-> **Turning concepts into code.  
-> Turning code into understanding.  
-> Turning understanding into problem-solving.**
-
-<br>
+[![Data Structures](https://img.shields.io/badge/Data%20Structures-Learning-6C63FF?style=for-the-badge)](#-skills--concepts-covered)
+[![Algorithms](https://img.shields.io/badge/Algorithms-Fundamentals-FF6B6B?style=for-the-badge)](#-article)
+[![Infosys Springboard](https://img.shields.io/badge/Infosys%20Springboard-Self%20Learning-007CC3?style=for-the-badge)](https://infyspringboard.onwingspan.com/)
 
 </div>
 
 ---
 
-<div align="center">
-
-### 🌟 FROM THEORY → TO CODE → TO CONFIDENCE
-
-</div>
-
----
-
-# 📖 TABLE OF CONTENTS
-
-<details>
-<summary><strong>🚀 Explore this README</strong></summary>
-
-<br>
-
-- [👋 About This Repository](#-about-this-repository)
-- [🎓 Learning Journey](#-learning-journey)
-- [📚 Course Overview](#-course-overview)
-- [🧠 Article](#-article)
-  - [🌱 Introduction](#-introduction)
-  - [📦 Understanding Data Structures](#-understanding-data-structures-through-python)
-  - [🔍 Learning Algorithms](#-learning-algorithms-through-implementation)
-  - [🥞 Stacks & Queues](#-understanding-stacks-and-queues)
-  - [🐍 Why Python](#-why-python-helps-beginners-learn-dsa)
-  - [🧩 Problem Solving](#-connecting-theory-with-problem-solving)
-  - [🌐 Real-Life Applications](#-dsa-in-real-life-applications)
-- [💡 Key Learning Outcomes](#-key-learning-outcomes)
-- [🛠️ Skills & Concepts](#️-skills--concepts)
-- [📊 Theory to Practice](#-from-theory-to-practice)
-- [🚀 Reflection](#-reflection)
-- [🎯 Conclusion](#-conclusion)
-- [📚 Reference](#-course-reference)
-
-</details>
-
----
-
-# 👋 ABOUT THIS REPOSITORY
+## 📌 About This Repository
 
 Welcome to my **Infosys Springboard Self-Learning Article** repository.
 
-This repository documents my learning and understanding of **Data Structures and Algorithms (DSA)** with Python.
+This repository contains an article based on my learning journey in **Data Structures and Algorithms (DSA)**, with a focus on how Python can make DSA concepts easier to understand and implement.
 
-The purpose of this article is to explore a simple but important question:
+The article focuses on connecting **theoretical concepts with practical programming**, helping beginners understand not only what a data structure or algorithm is, but also **how and why it is used**.
 
-> ### 💭 How can Python help beginners understand DSA more effectively?
-
-Data Structures and Algorithms can initially feel theoretical and difficult. Python provides a clean environment where learners can focus on **logic, problem-solving, and implementation** rather than complicated syntax.
-
-This article explores that connection and reflects on how practical implementation can turn abstract concepts into understandable programming ideas.
+> 💡 **Learning Philosophy**
+>
+> **Learn → Implement → Test → Debug → Understand → Improve**
 
 ---
 
+# 🎓 Learning Journey
+
+| 📌 Detail | Information |
+|:---|:---|
+| 🎓 **Platform** | Infosys Springboard |
+| 📚 **Learning Area** | Data Structures & Algorithms |
+| 📝 **Article Topic** | Bridging the Gap: How Python Simplifies Data Structures and Algorithms for Beginners |
+| 🐍 **Programming Language** | Python |
+| 📖 **Activity** | Self-Learning Article |
+| 👨‍💻 **Author** | `[Your Name]` |
+
+---
+
+# 📚 Course Overview
+
+**Infosys Springboard** provides structured learning resources that help students develop technical and professional skills.
+
+As part of my self-learning journey, I explored concepts related to **Data Structures and Algorithms** and focused on understanding how these concepts can be implemented using Python.
+
+The purpose of this article is to reflect on that learning experience and explain how Python can help beginners move from understanding DSA theoretically to applying it practically.
+
+### 🔗 Course Link
+
 <div align="center">
 
-## 🧭 THE LEARNING PATH
-
-### 📚 Learn
-↓
-### 🧠 Understand
-↓
-### 💻 Implement
-↓
-### 🧪 Test
-↓
-### 🐛 Debug
-↓
-### 🚀 Improve
+[![Open Infosys Springboard Course](https://img.shields.io/badge/🌐%20OPEN%20COURSE-Infosys%20Springboard-007CC3?style=for-the-badge)](https://infyspringboard.onwingspan.com/web/en/app/toc/lex_auth_01458327712050380831651/overview)
 
 </div>
 
 ---
 
-# 🎓 LEARNING JOURNEY
-
-<table>
-<tr>
-<td width="50%">
-
-### 📌 Course Details
-
-**Platform**  
-Infosys Springboard
-
-**Learning Area**  
-Data Structures & Algorithms
-
-**Activity**  
-Self-Learning Article
-
-</td>
-
-<td width="50%">
-
-### 💻 Technical Focus
-
-**Language**  
-Python
-
-**Core Area**  
-Data Structures & Algorithms
-
-**Learning Approach**  
-Theory + Practical Implementation
-
-</td>
-</tr>
-</table>
-
-### 👨‍💻 Author
-
-**`[Your Name]`**
-
-> *Computer Science Student*
-
----
-
-# 📚 COURSE OVERVIEW
-
-The **Infosys Springboard** learning platform provides structured learning resources that help students build technical knowledge and practical skills.
-
-As part of my self-learning journey, I explored concepts related to **Data Structures and Algorithms** and focused on understanding how these concepts can be represented and implemented using Python.
-
-The main goal was not simply to learn definitions, but to understand:
-
-- Why a particular data structure is used
-- How algorithms solve problems
-- How different approaches affect efficiency
-- How theoretical concepts translate into programs
-- How problem-solving can be improved through practice
-
-### 🔗 COURSE LINK
-
-<div align="center">
-
-[![🌐 OPEN INFOSYS SPRINGBOARD COURSE](https://img.shields.io/badge/🌐%20OPEN%20INFOSYS%20SPRINGBOARD%20COURSE-007CC3?style=for-the-badge)](https://infyspringboard.onwingspan.com/web/en/app/toc/lex_auth_01458327712050380831651/overview)
-
-</div>
-
----
-
-# 🧠 ARTICLE
+# 🧠 Article
 
 # Bridging the Gap: How Python Simplifies Data Structures and Algorithms for Beginners
-
----
 
 ## 🌱 Introduction
 
@@ -299,20 +191,15 @@ This creates a practical learning cycle:
 
 ```text
         📚 LEARN
-           │
-           ▼
+           ↓
        💻 IMPLEMENT
-           │
-           ▼
+           ↓
         🧪 TEST
-           │
-           ▼
+           ↓
         🐛 DEBUG
-           │
-           ▼
+           ↓
        🧠 UNDERSTAND
-           │
-           ▼
+           ↓
         🚀 IMPROVE
 ```
 
@@ -328,7 +215,7 @@ For example, if we need to search for an element, **linear search** is simple an
 
 This introduces an important programming habit:
 
-> ### 🎯 Choose a solution based on the problem and its constraints.
+> **Choose a solution based on the problem and its constraints.**
 
 Learning DSA therefore improves more than coding ability. It develops **logical thinking, problem decomposition, efficiency awareness, and structured decision-making**.
 
@@ -340,15 +227,17 @@ The important point is not simply knowing that an algorithm exists. A good progr
 
 Data Structures and Algorithms are used in many systems that we interact with every day.
 
-| 🧠 Concept | 🌍 Example Application |
+For example:
+
+| Concept | Example Application |
 |:---|:---|
-| 📋 **Arrays / Lists** | Storing collections of information |
-| 🥞 **Stack** | Undo and redo operations |
-| 🚶 **Queue** | Task scheduling and waiting systems |
-| 🌳 **Trees** | File systems and hierarchical data |
-| 🕸️ **Graphs** | Maps, networks, and social connections |
-| 🔎 **Searching** | Finding information efficiently |
-| 🔄 **Sorting** | Organizing data for easier access |
+| 📋 Arrays / Lists | Storing collections of information |
+| 🥞 Stack | Undo and redo operations |
+| 🚶 Queue | Task scheduling and waiting systems |
+| 🌳 Trees | File systems and hierarchical data |
+| 🕸️ Graphs | Maps, networks, and social connections |
+| 🔎 Searching | Finding information efficiently |
+| 🔄 Sorting | Organizing data for easier access |
 
 Understanding these applications made DSA feel more practical and relevant.
 
@@ -356,145 +245,104 @@ Instead of viewing algorithms as isolated programming questions, I started seein
 
 ---
 
-# 💡 KEY LEARNING OUTCOMES
+# 💡 Key Learning Outcomes
 
 Through this learning experience, I developed a better understanding of:
 
-<table>
-<tr>
-<td align="center">01<br>🧠<br><strong>DSA Fundamentals</strong></td>
-<td align="center">02<br>🐍<br><strong>Python Implementation</strong></td>
-<td align="center">03<br>⚡<br><strong>Efficiency</strong></td>
-</tr>
-
-<tr>
-<td align="center">04<br>🔎<br><strong>Algorithms</strong></td>
-<td align="center">05<br>🧩<br><strong>Problem Solving</strong></td>
-<td align="center">06<br>🐛<br><strong>Debugging</strong></td>
-</tr>
-
-<tr>
-<td align="center">07<br>📊<br><strong>Time Complexity</strong></td>
-<td align="center">08<br>💭<br><strong>Logical Thinking</strong></td>
-<td align="center">09<br>🌐<br><strong>Real Applications</strong></td>
-</tr>
-</table>
+| # | Learning Outcome |
+|:---:|:---|
+| 01 | 🧠 Understanding the purpose of common data structures |
+| 02 | 🔎 Understanding how algorithms solve problems step by step |
+| 03 | 🐍 Implementing DSA concepts using Python |
+| 04 | ⚡ Understanding the importance of algorithm efficiency |
+| 05 | 📊 Understanding basic time-complexity concepts |
+| 06 | 🧩 Breaking large problems into smaller parts |
+| 07 | 🔧 Testing and debugging solutions |
+| 08 | 💭 Choosing suitable data structures for different problems |
+| 09 | 🌐 Connecting DSA concepts with real-world applications |
 
 ---
 
-# 🛠️ SKILLS & CONCEPTS
+# 🛠️ Skills & Concepts Covered
 
-## 💻 Programming
+## 💻 Programming Concepts
 
-```text
-Python
-│
-├── Variables & Data Types
-├── Conditional Statements
-├── Loops
-├── Functions
-├── Lists
-├── Basic Problem Solving
-└── Debugging
-```
-
----
+- Python fundamentals
+- Variables and data types
+- Conditional statements
+- Loops
+- Functions
+- Lists
+- Basic problem solving
+- Debugging
 
 ## 📦 Data Structures
 
-| Structure | Principle | Example |
-|:---:|:---|:---|
-| 📋 **Array / List** | Collection of elements | Data storage |
-| 🥞 **Stack** | LIFO | Undo operation |
-| 🚶 **Queue** | FIFO | Waiting system |
-| 🔗 **Linked List** | Connected nodes | Sequential data |
-| 🌳 **Tree** | Hierarchical data | File system |
-| 🕸️ **Graph** | Relationships | Maps & networks |
-
----
+| Data Structure | Core Concept |
+|:---|:---|
+| 📋 **Array / List** | Collection of elements |
+| 🥞 **Stack** | Last In, First Out (LIFO) |
+| 🚶 **Queue** | First In, First Out (FIFO) |
+| 🔗 **Linked List** | Sequence of connected nodes |
+| 🌳 **Tree** | Hierarchical organization of data |
+| 🕸️ **Graph** | Representation of relationships and connections |
 
 ## ⚙️ Algorithms & Concepts
 
-```text
-🔍 Linear Search
-🔎 Binary Search
-🔄 Sorting Fundamentals
-🌐 Graph Traversal
-⏱️ Time Complexity
-🧠 Algorithmic Thinking
-🧩 Problem Decomposition
-💻 Practical Implementation
-```
+- 🔍 Linear Search
+- 🔎 Binary Search
+- 🔄 Sorting Fundamentals
+- 🌐 Graph Traversal Fundamentals
+- 🧠 Algorithmic Thinking
+- ⏱️ Time Complexity
+- 🧩 Problem Decomposition
+- 💻 Practical Implementation
 
 ---
 
-# 📊 FROM THEORY TO PRACTICE
+# 📊 From Theory to Practice
 
-Learning DSA becomes more meaningful when theoretical concepts are converted into working programs.
+A major part of learning DSA is understanding how theoretical concepts translate into actual programs.
 
-<div align="center">
+The learning process can be represented as:
 
 ```text
-              📚 THEORY
-                  │
-                  ▼
-          🧠 UNDERSTANDING
-                  │
-                  ▼
-             💻 CODE
-                  │
-                  ▼
-             🧪 TEST
-                  │
-                  ▼
-             🐛 DEBUG
-                  │
-                  ▼
-           📈 ANALYZE
-                  │
-                  ▼
-            🚀 IMPROVE
+┌───────────────────────────┐
+│        📚 THEORY          │
+│    Learn the concept      │
+└─────────────┬─────────────┘
+              ↓
+┌───────────────────────────┐
+│       🧠 UNDERSTAND       │
+│   Understand the logic    │
+└─────────────┬─────────────┘
+              ↓
+┌───────────────────────────┐
+│        💻 IMPLEMENT       │
+│      Write the code       │
+└─────────────┬─────────────┘
+              ↓
+┌───────────────────────────┐
+│          🧪 TEST          │
+│      Check the output     │
+└─────────────┬─────────────┘
+              ↓
+┌───────────────────────────┐
+│         🐛 DEBUG          │
+│       Fix the errors      │
+└─────────────┬─────────────┘
+              ↓
+┌───────────────────────────┐
+│         🚀 IMPROVE        │
+│ Make the solution better  │
+└───────────────────────────┘
 ```
 
-### **Theory without practice = Understanding**
-
-### **Practice without theory = Guessing**
-
-### **Theory + Practice = Real Learning**
-
-</div>
+This approach helped me understand that programming is not just about getting the correct output. It is also about understanding the process used to reach that output.
 
 ---
 
-# 🧠 A SIMPLE EXAMPLE
-
-### 🔍 Linear Search
-
-```python
-numbers = [12, 25, 37, 48, 59]
-target = 37
-
-for number in numbers:
-    if number == target:
-        print("Element found")
-        break
-```
-
-### ⏱️ Complexity
-
-| Case | Complexity |
-|:---|:---:|
-| Best Case | **O(1)** |
-| Average Case | **O(n)** |
-| Worst Case | **O(n)** |
-
-This small example demonstrates an important DSA lesson:
-
-> **Writing working code is only the beginning. Understanding how efficiently it works is equally important.**
-
----
-
-# 🚀 REFLECTION
+# 🚀 Reflection
 
 The most valuable part of this learning experience was understanding that **DSA is not simply about remembering definitions or writing code that produces the correct output**.
 
@@ -504,9 +352,9 @@ Before studying these concepts, a problem could sometimes appear as one large ta
 
 Python made this process more approachable because its readable syntax allowed me to focus on the underlying logic.
 
-> ### 💭 My Biggest Takeaway
+> 💭 **My Biggest Takeaway**
 >
-> **"Programming becomes more meaningful when I understand not only how a solution works, but also why it is designed that way."**
+> *Programming becomes more meaningful when I understand not only how a solution works, but also why it is designed that way.*
 
 Another important lesson was that mistakes are a natural part of learning programming. Debugging an incorrect solution can often teach more than simply looking at a correct solution.
 
@@ -514,7 +362,7 @@ The process of writing code, testing it, finding errors, and improving it helped
 
 ---
 
-# 🎯 CONCLUSION
+# 🎯 Conclusion
 
 Data Structures and Algorithms form an important foundation for computer science and software development. Although DSA may appear challenging at first, using a beginner-friendly language such as Python can make the learning process more approachable.
 
@@ -524,86 +372,64 @@ By implementing data structures and algorithms instead of only reading about the
 
 Ultimately, learning DSA is not about memorizing algorithms. It is about developing the ability to:
 
-<div align="center">
-
-### 🔎 ANALYZE
-↓
-### 🧩 DECOMPOSE
-↓
-### 💡 DESIGN
-↓
-### 💻 IMPLEMENT
-↓
-### 🧪 TEST
-↓
-### ⚡ OPTIMIZE
-
-</div>
+```text
+       🔎 ANALYZE
+          ↓
+     🧩 DECOMPOSE
+          ↓
+       💡 DESIGN
+          ↓
+       💻 IMPLEMENT
+          ↓
+       🧪 TEST
+          ↓
+       ⚡ OPTIMIZE
+```
 
 This mindset is one of the most valuable skills a computer science student can develop.
 
 ---
 
-# ⭐ FINAL TAKEAWAY
+# ⭐ Key Takeaway
 
 <div align="center">
 
-## 🐍 PYTHON
+## 🐍 Python makes DSA easier to approach.
 
-### Makes DSA easier to approach.
+### 🧠 DSA makes problem-solving more structured.
 
-<br>
-
-## 🧠 DSA
-
-### Makes problem-solving more structured.
+### 🚀 Together, they build stronger programming fundamentals.
 
 <br>
 
-## 🚀 TOGETHER
-
-### They build stronger programming fundamentals.
-
-<br>
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-### **LEARN • IMPLEMENT • EXPERIMENT • IMPROVE**
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+**LEARN • IMPLEMENT • EXPERIMENT • IMPROVE**
 
 </div>
 
 ---
 
-# 📚 COURSE REFERENCE
+# 📚 Course Reference
 
 ### 🎓 Infosys Springboard
 
-**Learning Area:** Data Structures & Algorithms  
-**Activity:** Self-Learning Article  
-**Topic:** Bridging the Gap: How Python Simplifies Data Structures and Algorithms for Beginners
+**Learning Area:** Data Structures & Algorithms
 
-<br>
+**Activity:** Self-Learning Article
 
-🔗 **Course:**  
+🔗 **Course Link:**  
 https://infyspringboard.onwingspan.com/web/en/app/toc/lex_auth_01458327712050380831651/overview
 
 ---
 
-# 👨‍💻 AUTHOR
+# 👨‍💻 Author
 
 <div align="center">
 
-## `[Your Name]`
+## Kush Pithadia
 
-### Computer Science Student
+**Cybersecurity Student**
 
-🎓 **Infosys Springboard — Self-Learning Article**
-
-<br>
-
-> *"Every complex problem becomes easier when we learn to break it into smaller, logical steps."*
+*Infosys Springboard — Self-Learning Article*
 
 </div>
 
@@ -611,21 +437,13 @@ https://infyspringboard.onwingspan.com/web/en/app/toc/lex_auth_01458327712050380
 
 <div align="center">
 
-<br>
-
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-## 🎓 INFOSYS SPRINGBOARD
+### 🎓 INFOSYS SPRINGBOARD
 
-### DATA STRUCTURES & ALGORITHMS × PYTHON
-
-<br>
-
-**📚 Learn. 💻 Build. 🧠 Understand. 🚀 Grow.**
+**DATA STRUCTURES & ALGORITHMS × PYTHON**
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-<br>
 
 ⭐ **Thank you for reading!**
 
