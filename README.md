@@ -44,7 +44,7 @@ The article focuses on connecting **theoretical concepts with practical programm
 | 📝 **Article Topic** | Bridging the Gap: How Python Simplifies Data Structures and Algorithms for Beginners |
 | 🐍 **Programming Language** | Python |
 | 📖 **Activity** | Self-Learning Article |
-| 👨‍💻 **Author** | `[Your Name]` |
+| 👨‍💻 **Author** | Kush Pithadia |
 
 ---
 
